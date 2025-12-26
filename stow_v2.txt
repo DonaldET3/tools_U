@@ -1,0 +1,14 @@
+
+stow version 2
+
+skip 512 bytes
+ODS1
+version 2
+version number duplicate
+
+2 byte segment length
+segment length is repeated three times
+first unchanged
+second XORed with AAAA
+third XORed with 5555
+
